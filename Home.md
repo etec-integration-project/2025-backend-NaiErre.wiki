@@ -1,6 +1,6 @@
 # UM Tesorería MercadoPago Service Wiki
 
-Bienvenido a la Wiki del servicio de integración con MercadoPago de UM Tesorería.
+Bienvenido a la Wiki del Backend E-commerce de Naiara Errecalde.
 
 ## Navegación Rápida
 
